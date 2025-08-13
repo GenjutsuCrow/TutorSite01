@@ -1,0 +1,92 @@
+.btnSub{
+    background-color: aqua;
+}
+
+.firstWord{
+    font-size: 30px;
+    padding-left: 140px;
+}
+
+.secondWord{
+    font-size: 30px;
+    padding-left: 140px;
+}
+
+.iconPic{
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    margin-left: 200px;
+}
+
+.servicePic{
+    height: 110px;
+    width: 110px;
+    border-radius: 55px;
+}
+
+.bodyContainer{
+    margin: auto;
+    padding-left: 350px;
+}
+
+.titleWord{
+    color: white;
+    font-size: 50px;
+    padding-left: 240px;
+}
+
+.titleCon{
+    background-color: gold;
+    height: 60px;
+    box-shadow: 5px;
+}
+
+.cardCon{
+    background-color: gold;
+    border-radius: 5%;
+    width: 360px;
+    padding-left: 200px;
+
+}
+
+.inputFields{
+    width: 160px;
+}
+
+.serviceText{
+    font-size: 20px;
+    color: white;
+}
+
+.aboutText{
+    width: 560px;
+    background-color: gold;
+    border-radius: 5px;
+}
+
+.aboutUsText{
+    padding-left: 200px;
+    color: white;
+    font-size: 20px;
+}
+
+.contactDiv{
+    width: 560px;
+    background-color: gold;
+    border-radius: 5px;
+}
+
+
+.founderPic{
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    margin-left: 200px;
+}
+
+.contactText{
+    padding-left: 200px;
+    color: white;
+    font-size: 20px;
+}
